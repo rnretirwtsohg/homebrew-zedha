@@ -1,6 +1,6 @@
 cask "zedha" do
-  version "1.22.0-zedha.1"
-  sha256 "5afccea70de98cf2ef23bec517b9e1ea4e635af12809fae96e2b1861a30212ec"
+  version "1.30.2-zedha.1"
+  sha256 "cb31bfabfcf5349e971ef46b60bc47da8e786e14fea362292faa2718fdd7ca9c"
 
   url "https://github.com/rnretirwtsohg/zedha/releases/download/v#{version}/Zedha-aarch64.dmg"
   name "Zedha"
